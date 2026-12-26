@@ -1,0 +1,30 @@
+{
+ "jogos": [
+  {
+   "id": "veleiro", "nome": "Veleiro", "repo": "veleiro", "zip": "Veleiro-online.zip",
+   "abrir": "Veleiro/Veleiro.exe", "capa": "capas/veleiro.jpg",
+   "sobre": "Simulador de vela no Guaíba e na Lagoa dos Patos. Faça a aula, entregue cargas, dispute regatas ou veleje com amigos.",
+   "destaques": ["Aula de vela para quem nunca velejou", "Regatas contra outros barcos", "Velejar com amigos, online"]
+  },
+  {
+   "id": "raiders", "nome": "Raiders", "repo": "raiders", "zip": "Raiders.zip",
+   "abrir": "Raiders/Raiders.exe", "capa": "capas/raiders.jpg",
+   "sobre": "Tiro em terceira pessoa, 2 contra 2: um time arma a bomba, o outro impede, e os drones atacam todo mundo.",
+   "destaques": ["Partidas de 2 contra 2", "Seis skins para escolher", "Drones que atacam os dois times"]
+  },
+  {
+   "id": "colosso", "nome": "Colosso", "repo": "colosso", "zip": "Colosso.zip",
+   "abrir": "Colosso/colosso.exe", "capa": "capas/colosso.jpg",
+   "sobre": "Escale gigantes de pedra, ache os pontos fracos e derrube cada um deles.",
+   "destaques": ["Jogue com o herói ou a heroína", "Escale agarrando o pelo e as quinas", "Ataque os pontos fracos"]
+  },
+  {
+   "id": "farrapos", "nome": "Guerra dos Farrapos", "repo": "farrapos", "zip": "Farrapos.zip",
+   "abrir": "Guerra dos Farrapos/python/python.exe",
+   "argumentos": ["-B", "{pasta}/Guerra dos Farrapos/jogo/servidor.py", "--abrir"], "janela": true,
+   "capa": "capas/farrapos.jpg",
+   "sobre": "Estratégia de tabuleiro na Revolução Farroupilha, contra o computador. O jogo abre no navegador.",
+   "destaques": ["Você escolhe quantos computadores entram na sala", "Objetivos para 2 e 3 jogadores", "Zoom no mapa"]
+  }
+ ]
+}
