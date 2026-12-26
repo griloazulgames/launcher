@@ -25,6 +25,12 @@
    "capa": "capas/farrapos.jpg",
    "sobre": "Estratégia de tabuleiro na Revolução Farroupilha, contra o computador. O jogo abre no navegador.",
    "destaques": ["Você escolhe quantos computadores entram na sala", "Objetivos para 2 e 3 jogadores", "Zoom no mapa"]
+  },
+  {
+   "id": "gaucho-mori", "nome": "Gaucho Mori", "repo": "gaucho-mori", "zip": "GauchoMori.zip",
+   "abrir": "GauchoMori/GauchoMori.exe", "capa": "capas/gaucho-mori.jpg",
+   "sobre": "Duelos de espada e adaga com física, na Guerra dos Farrapos. Lute online com até 6 jogadores ou treine contra bots.",
+   "destaques": ["Lâminas que se chocam de verdade", "Farrapos contra imperiais, online", "Sabre, espada, facão, adaga e poncho"]
   }
  ]
 }
