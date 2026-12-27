@@ -1,6 +1,6 @@
 # Launcher Grilo Azul
 
-Instala, atualiza e abre os jogos da Grilo Azul Games: Veleiro, Raiders, Colosso, Guerra dos Farrapos e Gaucho Mori.
+Instala, atualiza e abre os jogos da Grilo Azul Games: Veleiro, Raiders, Colosso, Guerra dos Farrapos, Gaucho Mori, Boliche do Grilo e Kart & Rally.
 
 ## Baixar (Windows)
 

@@ -37,6 +37,12 @@
    "abrir": "Boliche/Boliche.exe", "capa": "capas/boliche.jpg",
    "sobre": "Boliche com física de verdade para 2 a 6 amigos, no mesmo PC ou online. Jogue pelas regras oficiais ou no modo Maluco.",
    "destaques": ["De 2 a 6 jogadores, no mesmo PC ou online", "Modo Maluco, com cartas e pistas que mudam", "Mata-mata: o último de pé vence"]
+  },
+  {
+   "id": "kart-rally", "nome": "Kart & Rally", "repo": "kart-rally", "zip": "KartRally.zip",
+   "abrir": "KartRally/KartRally.exe", "capa": "capas/kart-rally.jpg",
+   "sobre": "Corrida com física realista. Dispute no kart contra adversários, com paradas no box, ou encare o rally na terra contra o relógio.",
+   "destaques": ["Kart: pneus que gastam, gasolina e box", "Rally: saltos, calombos e copiloto falando", "Ajudas para quem está começando"]
   }
  ]
 }
