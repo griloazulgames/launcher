@@ -31,6 +31,12 @@
    "abrir": "GauchoMori/GauchoMori.exe", "capa": "capas/gaucho-mori.jpg",
    "sobre": "Duelos de espada e adaga com física, na Guerra dos Farrapos. Lute online com até 6 jogadores ou treine contra bots.",
    "destaques": ["Lâminas que se chocam de verdade", "Farrapos contra imperiais, online", "Sabre, espada, facão, adaga e poncho"]
+  },
+  {
+   "id": "boliche", "nome": "Boliche do Grilo", "repo": "boliche", "zip": "Boliche.zip",
+   "abrir": "Boliche/Boliche.exe", "capa": "capas/boliche.jpg",
+   "sobre": "Boliche com física de verdade para 2 a 6 amigos, no mesmo PC ou online. Jogue pelas regras oficiais ou no modo Maluco.",
+   "destaques": ["De 2 a 6 jogadores, no mesmo PC ou online", "Modo Maluco, com cartas e pistas que mudam", "Mata-mata: o último de pé vence"]
   }
  ]
 }
