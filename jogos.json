@@ -40,7 +40,7 @@
   },
   {
    "id": "kart-rally", "nome": "Kart & Rally", "repo": "kart-rally", "zip": "KartRally.zip",
-   "abrir": "KartRally/KartRally.exe", "capa": "capas/kart-rally-2.jpg",
+   "abrir": "KartRally/KartRally.exe", "capa": "capas/kart-rally-3.jpg",
    "sobre": "Corrida com física realista. Dispute no kart contra adversários, com paradas no box, ou encare o rally na terra contra o relógio.",
    "destaques": ["Kart: pneus que gastam, gasolina e box", "Rally: saltos, calombos e copiloto falando", "Ajudas para quem está começando"]
   }
